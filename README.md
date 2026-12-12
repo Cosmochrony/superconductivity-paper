@@ -48,11 +48,12 @@ Instead, symmetry and scaling constraints are analyzed directly.
 In conventional superconductors:
 
 - composite stabilization is mediator-assisted
-- the framework reproduces London electrodynamics
-- Ginzburg–Landau structure emerges at long wavelengths
+- a supplied charge-2e connection and SI gradient functional give the London current
+- screening and flux quantization additionally require the stated Maxwell, bulk and contour conditions
+- phase locking alone does not derive the full Ginzburg–Landau potential
 - amplitude and phase scales remain tightly coupled
 
-The formalism reduces consistently to standard phenomenology in this limit.
+These are conditional phase-gradient consequences, rather than a derivation of all standard BCS phenomenology.
 
 ## Strongly Correlated Regime
 
