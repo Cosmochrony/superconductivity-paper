@@ -17,11 +17,12 @@
     \end{equation}
     plays the role of an effective phase variable.
 
-    The electromagnetic potential $A$ is identified with the connection
-    associated with this $U(1)$ fiber in the projected description.
-    It is not an additional gauge field introduced independently,
-    but the connection of the fiber as it appears in the effective theory.
-    Gauge covariance therefore fixes the only admissible covariant gradient
+    The internal Hopf connection is not yet a spacetime electromagnetic potential.
+    We supply a spacetime $U(1)$ potential $A$ and a representation of charge $q$
+    for the effective phase field.
+    Relating this bundle and connection to the internal fibre would require a specified map
+    and compatible transport data, not derived here.
+    On those supplied data, the first-order covariant phase gradient is
     for the fiber phase,
     \begin{equation}
       D\theta \equiv \nabla \theta - \frac{q}{\hbar} A ,
@@ -30,8 +31,10 @@
     where $q$ denotes the effective topological charge
     of the configuration under consideration.
 
-    No further gauge postulate is introduced.
-    The $U(1)$ structure is entirely inherited from the fiber geometry.
+    The electromagnetic bundle, connection and charge dictionary are model inputs.
+    The internal $S^3$ geometry does not derive them.
+    Winding is considered in a fixed circle fibre or a fixed trivialisation, not as a
+    noncontractible loop in the whole $S^3$.
 
   \subsection{Topological Excitations and Composite Classes}
     \label{subsec:topological-excitations}
@@ -42,7 +45,7 @@
     \begin{equation}
       w = 1 ,
     \end{equation}
-    and couples to the connection with effective charge $q=e$.
+    and is assigned effective charge $q=e$ as a physical identification, not a topological theorem.
 
     A bound composite of two such excitations forms a distinct
     topological class characterized by
@@ -61,7 +64,7 @@
       D\theta = \nabla \theta - \frac{2e}{\hbar} A .
       \label{eq:covariant-theta-2e}
     \end{equation}
-    This composite degree of freedom therefore carries effective charge $2e$
+    Under the supplied dictionary $q=we$, this composite degree of freedom carries charge $2e$
     and supports a collective phase variable $\theta$.
 
   \subsection{Projective Gap and Stability Criterion}
@@ -125,14 +128,25 @@
     \begin{equation}
       \mathcal{F}
       \supset
-      \frac{\hbar^2 \rho_s}{2 m^*}
+      \frac{\hbar^2 n_s}{2 m^*}
       \left(
         \nabla \theta - \frac{2e}{\hbar} A
       \right)^2 ,
       \label{eq:london-structure}
     \end{equation}
-    where $\rho_s$ is the phase stiffness
-    and $m^*$ the effective inertia of the composite mode.
+    where $n_s$ is the composite number density per volume, in $\mathrm{m}^{-3}$,
+    and $m^*$ is the supplied effective inertia.
+    We use SI units: $A$ is the electromagnetic vector potential, and the static
+    electromagnetic energy density includes $B^2/(2\mu_0)$ with $B=\nabla\times A$.
+    For a layer of specified thickness $d$ with phase uniform across it, integrating the
+    gradient density through the layer defines the energy stiffness
+    \begin{equation}
+      \Upsilon=\frac{\hbar^2 d n_s}{m^*},
+      \qquad f_{\mathrm{grad}}^{(2\mathrm{D})}=\frac{\Upsilon}{2}(D\theta)^2.
+      \label{eq:stiffness-SI}
+    \end{equation}
+    The thickness $d$ is an explicit physical datum and is never fitted to preserve a prediction.
+    The energy-valued $\Upsilon$ is distinct from the volume density $n_s$.
 
     Equation~\ref{eq:london-structure}
     is structurally identical to the London
@@ -141,8 +155,8 @@
     of breaking global fiber coherence,
     not from an assumed symmetry-breaking potential.
 
-    The Meissner effect, flux quantization,
-    and the effective mass of the gauge field
-    follow directly from Eq.~\ref{eq:london-structure}.
+    Meissner screening additionally requires Maxwell dynamics and a static uniform vortex-free bulk.
+    Flux quantization requires a nonsingular phase and zero covariant phase gradient on the contour.
+    These conditions, rather than topology alone, enter the following conditional calculations.
     These consequences will be developed explicitly
     in the following sections.

@@ -7,7 +7,7 @@ set -e  # Exit on error
 
 # Configuration
 TEX_FILE="tex/Superconductivity.tex"
-OUTPUT_DIR="pdf"
+OUTPUT_DIR="out"
 MAIN_NAME="Superconductivity"
 
 # Colors for output
