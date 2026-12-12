@@ -3,5 +3,6 @@
   "web_url": "https://cosmochrony.org/science/superconductivity/",
   "main_tex": "tex/Superconductivity.tex",
   "zenodo_id": 18718224,
-  "doi": "10.5281/zenodo.18718224"
+  "doi": "10.5281/zenodo.18718224",
+  "notes": "Version 1.1 separates the supplied internal Hopf carrier, physical charge dictionary and spacetime electromagnetic connection. Conditional London and flux calculations carry their required hypotheses. SI volume density n_s is distinguished from layer energy stiffness Upsilon=hbar^2 d n_s/m*, with explicit non-fitted thickness d; the London coefficient is 4 mu_0 e^2 n_s/m* and BKT uses renormalized Upsilon_R. Existing ratio estimates remain conditional on the stated inter-material stiffness matching; no numerical parameter is recalibrated."
 }

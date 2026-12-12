@@ -48,11 +48,12 @@ Instead, symmetry and scaling constraints are analyzed directly.
 In conventional superconductors:
 
 - composite stabilization is mediator-assisted
-- the framework reproduces London electrodynamics
-- Ginzburg–Landau structure emerges at long wavelengths
+- a supplied charge-2e connection and SI gradient functional give the London current
+- screening and flux quantization additionally require the stated Maxwell, bulk and contour conditions
+- phase locking alone does not derive the full Ginzburg–Landau potential
 - amplitude and phase scales remain tightly coupled
 
-The formalism reduces consistently to standard phenomenology in this limit.
+These are conditional phase-gradient consequences, rather than a derivation of all standard BCS phenomenology.
 
 ## Strongly Correlated Regime
 
@@ -158,3 +159,14 @@ Independent theoretical analysis, numerical testing,
 and experimental verification are strongly encouraged.
 Please open an issue to discuss limitations,
 alternative interpretations, or possible extensions.
+
+## Supplied data and SI normalization
+
+The Hopf carrier, physical charge dictionary q=we and spacetime electromagnetic connection are model
+inputs, not consequences of non-injectivity. London screening and flux quantization hold only with
+the charged-phase, Maxwell and contour/bulk conditions stated in the paper.
+The volume composite density is $n_s$; the energy stiffness of a layer of specified thickness $d$ is
+$\Upsilon=\hbar^2 d n_s/m^*$. SI screening gives $\lambda_L^{-2}=4\mu_0e^2n_s/m^*$;
+the BKT criterion uses $\Upsilon_R(T_c^-)$. Scaling with $\delta J$ is an energy-stiffness Ansatz.
+The existing calibrated ratio estimates remain conditional on a common renormalized-stiffness matching;
+no thickness, mass or new constant is fitted to save their values. Compilation generates `out/`.

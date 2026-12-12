@@ -101,65 +101,38 @@
     of Eq.~\ref{eq:london-structure}
     governs long-wavelength electrodynamics.
 
-    Varying the free energy with respect to $A$
-    yields the London equation
+    Add the SI magnetic energy density $B^2/(2\mu_0)$ to the supplied phase-gradient density.
+    The supercurrent is
+    \[
+      j_s=-\frac{\partial f_{\mathrm{grad}}}{\partial A}
+      =\frac{2e\hbar n_s}{m^*}
+        \left(\nabla\theta-\frac{2e}{\hbar}A\right).
+    \]
+    In a static bulk with uniform $n_s>0$, no vortices and Maxwell equation
+    $\nabla\times B=\mu_0j_s$, its curl yields
     \begin{equation}
-      \nabla^2 \mathbf{B}
-      =
-      \frac{1}{\lambda_L^2}
-      \mathbf{B},
+      \nabla^2 B=\frac{B}{\lambda_L^2},\qquad
+      \lambda_L^{-2}=\frac{4\mu_0e^2n_s}{m^*}.
       \label{eq:london-equation}
     \end{equation}
-    with penetration depth
-    \begin{equation}
-      \lambda_L^{-2}
-      =
-      \frac{4 e^2 \rho_s}{\hbar^2 m^*}.
-    \end{equation}
-
-    The magnetic field is therefore expelled
-    from the bulk over the scale $\lambda_L$,
-    demonstrating the Meissner effect.
-    In this interpretation,
-    the gauge field acquires an effective mass
-    through phase locking of the fiber,
-    analogous to the Anderson--Higgs mechanism
-    in condensed matter systems.
+    Screening follows under these supplied conditions; Maxwell dynamics and the charge-$2e$
+    coupling are not derived from the internal Hopf fibration.
 
   \subsection{Flux Quantization}
     \label{subsec:flux-quantization}
 
-    A vortex corresponds to a topological defect
-    in the fiber phase.
-    Around a closed contour encircling the vortex core,
-    \begin{equation}
-      \oint \nabla \theta \cdot d\ell
-      =
-      2\pi n,
-      \qquad n \in \mathbb{Z}.
-    \end{equation}
-
-    Imposing $D\theta = 0$ outside the core,
-    one obtains
-    \begin{equation}
-      \oint A \cdot d\ell
-      =
-      \frac{\hbar}{2e}
-      \oint \nabla \theta \cdot d\ell
-      =
-      n \frac{h}{2e}.
-    \end{equation}
-
-    The magnetic flux is therefore quantized in units
-    \begin{equation}
-      \Phi_0
-      =
-      \frac{h}{2e}.
-    \end{equation}
-
-    Flux quantization follows directly
-    from the topological winding of the fiber phase
-    and does not require an independent postulate.
+    Let $C$ be a closed contour where the order parameter is nonzero and single-valued,
+    so that its phase winding satisfies
+    \[
+      \oint_C\nabla\theta\cdot d\ell=2\pi n,\qquad n\in\mathbb Z.
+    \]
+    Under the additional condition $D\theta=0$ on $C$, and the supplied charge-$2e$ coupling,
+    \[
+      \Phi=\oint_C A\cdot d\ell
+      =\frac{\hbar}{2e}\oint_C\nabla\theta\cdot d\ell=n\frac{h}{2e}.
+    \]
+    This gives $\Phi_0=h/(2e)$ conditionally. A contour with vanishing order parameter or nonzero
+    supercurrent does not satisfy this argument merely by lying outside a chosen core.
 
   \subsection{Summary of the Low-\texorpdfstring{$T_c$}{Tc} Regime}
     \label{subsec:lowTc-summary}
@@ -167,14 +140,11 @@
     In the conventional regime,
     a mediator lowers the projective gap
     and stabilizes an isotropic $w=2$ composite.
-    Global phase locking of these composites
-    generates the London and Ginzburg--Landau structures,
-    the Meissner effect,
-    and flux quantization.
-
-    The standard BCS phenomenology
-    is therefore recovered as a special case
-    of mediator-stabilized projective phase locking.
+    Given the charge-$2e$ connection and SI gradient functional, phase locking supports the London current.
+    Static Maxwell dynamics, uniform positive density and a vortex-free region give the screening relation above.
+    The stated nonsingular-contour and vanishing covariant-gradient conditions give flux quantization.
+    These conditional phase-gradient consequences do not derive the full Ginzburg--Landau potential
+    or microscopic BCS phenomenology.
     The essential structural ingredient
     is not the specific form of the interaction,
     but the existence of a stable $w=2$ composite class
