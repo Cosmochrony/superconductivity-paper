@@ -1,4 +1,4 @@
-\section{Operational Definition and Quantitative Grounding of the Frustration Proxy $\mathcal{F}$}
+\section{Operational Definition of the Frustration Proxy $\mathcal{F}$}
   \label{app:frustration}
 
   \subsection{Microscopic Definition}
@@ -63,58 +63,28 @@
     Higher-order corrections in $f_\square$ renormalise $\alpha_0$ but do not alter the monotonic
     relation between $\mathcal{F}$ and $S(\pi,\pi)/S_{\max}$: the structure factor remains a
     strictly decreasing function of $f_\square$ for all $f_\square < 1/2$, so the qualitative
-    selection mechanism is unaffected unless fine-tuned cancellations occur (see Section~8.3).
+    selection mechanism is unaffected unless fine-tuned cancellations occur (see Section~\ref{subsec:limitations}).
 
-  \subsection{Doping Dependence and Typical Values}
+  \subsection{Doping Dependence}
     \label{subsec:doping-dependence-and-typical-values}
 
     The carrier concentration $\delta$ modifies both the exchange scale and the magnetic order.
     To leading order in the $t$--$J$ model,
     \begin{equation}
-      J_\textrm{eff}(\delta) \;\approx\; J\,(1 - 2\delta), \qquad
-      S(\pi,\pi;\delta) \;\approx\; S(\pi,\pi;0)\,(1 - \beta\,\delta),
+      J_\textrm{eff}(\delta) \;\approx\; J\,(1 - 2\delta).
       \label{eq:doping}
     \end{equation}
-    where $\beta \sim 3$--$5$ is extracted from neutron scattering and RIXS measurements.
-    Combining Eqs.~\eqref{eq:Fproxy} and \eqref{eq:doping} gives the doping-dependent proxy
-    \begin{equation}
-      \mathcal{F}(\delta) \;\propto\; S(\pi,\pi;\delta)
-      \;\approx\; \mathcal{F}_0\,(1 - \beta\,\delta),
-      \label{eq:Fdoping}
-    \end{equation}
-    which decreases monotonically from $\mathcal{F}_0$ at half-filling toward zero in the
-    heavily overdoped regime, consistent with the dome structure discussed in Section~5.5.
-
-    Representative values for the two material families considered in this work are collected in
-    Table~\ref{tab:Fvalues}.
-
-    \begin{table}[h]
-      \centering
-      \caption{Representative values of the frustration proxy $\mathcal{F}$ at optimal doping,
-        extracted from neutron scattering and RIXS measurements of $S(\pi,\pi)$.
-        $S_{\max}$ is normalised to the fully-ordered value at half-filling.}
-      \label{tab:Fvalues}
-      \begin{tabular}{lcccc}
-        \hline
-        Material & $J$ (meV) & $\delta_\textrm{opt}$ &
-        $S(\pi,\pi)/S_{\max}$ & $\mathcal{F}$ (proxy) \\
-        \hline
-        LSCO (optimal)     & $\sim 130$      & $0.16$      & $0.30$--$0.45$ & large    \\
-        YBCO (optimal)     & $\sim 120$      & $0.16$      & $0.25$--$0.40$ & large    \\
-        La$_3$Ni$_2$O$_7$ & $\sim 50$--$70$ & $\sim 0.15$ & $0.10$--$0.20$ & moderate \\
-        \hline
-      \end{tabular}
-    \end{table}
-
-    The cuprate values are consistent with strong staggered frustration, selecting
-    $d_{x^2-y^2}$ symmetry.
-    The nickelate values reflect a substantially reduced and partially isotropized frustration
-    sector, consistent with the $s^\pm$ prediction of Section~6.
+    The model assumes that the proxy $\mathcal{F}(\delta) \propto S(\pi,\pi;\delta)$ decreases
+    from its half-filling value $\mathcal{F}_0$ toward zero in the heavily overdoped regime,
+    consistent with the dome structure discussed in Section~\ref{subsec:dome-final}.
+    No measured doping slope of $S(\pi,\pi)$ is used: equal-time values normalised as in
+    Eq.~\eqref{eq:Fproxy} were not identified for the materials discussed here,
+    and Cu $L_3$-edge RIXS does not reach $(\pi,\pi)$~\cite{LeTacon2011Paramagnons}.
 
   \subsection{Relation between $\mathcal{F}$ and the Frustration Ratio $r_F$}
     \label{subsec:relation-between-F-and-the-frustration-ratio-r_f}
 
-    The dimensionless frustration ratio $r_F$ introduced in Eq.~(31) of the main text is defined as
+    The dimensionless frustration ratio $r_F$ introduced in Eq.~\eqref{eq:rF-definition} is defined as
     the normalised frustration density:
     \begin{equation}
       r_F \;\equiv\; \frac{\mathcal{F}}{\mathcal{F}_\textrm{crit}},
@@ -129,7 +99,8 @@
       r_F \;\approx\; \frac{S(\pi,\pi)}{S(\pi,\pi)\big|_{\delta=0}},
       \label{eq:rF_proxy}
     \end{equation}
-    so that $r_F$ is directly accessible from the ratio of the measured structure factor at doping
+    so that $r_F$ would be accessible from the ratio of the structure factor at doping
     $\delta$ to its half-filling reference value.
-    This identification makes the frustration ratio an observable quantity independent of any
-    free fitting parameter.
+    No such measured ratio is used in this work: none was identified for the materials
+    discussed, and Cu $L_3$-edge RIXS does not reach $(\pi,\pi)$.
+    The frustration ratio is therefore a model quantity in the present paper.

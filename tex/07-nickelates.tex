@@ -10,19 +10,19 @@
     but differ in several structural respects.
 
     First,
-    the antiferromagnetic structure factor
-    at wavevector $(\pi,\pi)$
-    is significantly reduced relative to cuprates.
-    RIXS and neutron measurements indicate
-    a smaller magnetic exchange scale
-    $J_{\mathrm{Ni}}$
-    and a weaker peak intensity
-    $S_{\mathrm{Ni}}(\pi,\pi)$.
+    the magnetic exchange scale is smaller.
+    RIXS on undoped NdNiO$_2$ films gives a nearest-neighbour exchange
+    $J_1 \approx 64$~meV~\cite{Lu2021NickelateMagnons},
+    whereas neutron fits for La$_2$CuO$_4$ give $J \approx 111$--$143$~meV,
+    depending on the exchange model~\cite{Coldea2001SpinWaves,Headings2010AnomalousSpinWaves}.
+    A correspondingly weaker antiferromagnetic structure factor
+    $S_{\mathrm{Ni}}(\pi,\pi)$ is assumed in what follows;
+    no measured comparison with cuprates is available.
 
     Second,
     the Fermi surface is multi-band.
     In addition to the Ni-derived band,
-    an electron pocket near $\Gamma=(0,0)$
+    a self-doped electron pocket
     originating from rare-earth orbitals
     modifies the nesting properties
     and partially isotropizes the electronic structure.
@@ -38,9 +38,10 @@
     where $r_{\mathcal F}$
     is taken as a first-order proxy
     proportional to $S(\pi,\pi)$.
-    A quantitative definition of this proxy
-    and representative experimental values
-    are given in Appendix~\ref{app:frustration}.
+    The definition of this proxy
+    is given in Appendix~\ref{app:frustration};
+    the inequality is an assumption of the model,
+    not a measured result.
 
   \subsection{Predicted Gap Symmetry}
     \label{subsec:nickelates-symmetry}
@@ -55,9 +56,9 @@
     the strong staggered $(\pi,\pi)$ frustration
     selects the $B_{1g}$ representation
     ($d_{x^2-y^2}$ symmetry).
-    In nickelates,
+    In infinite-layer nickelates,
     the reduced frustration amplitude
-    and the presence of a $\Gamma$ pocket
+    and the presence of a rare-earth-derived pocket
     alter the minimization landscape.
 
     The framework predicts that
@@ -92,69 +93,55 @@
     by the real-space frustration ratio
     rather than by a momentum-dependent interaction kernel.
 
-  \subsection{Quantitative Estimate of the Critical Temperature}
+    \paragraph{Status with respect to current observations.}
+    The prediction concerns infinite-layer compounds;
+    it makes no statement about bilayer La$_3$Ni$_2$O$_7$.
+    For the infinite-layer samples examined,
+    the clause that the gap is nodeless within each pocket
+    is in tension with some observations.
+    Penetration-depth measurements on La- and Pr-based films ($x=0.2$)
+    show a low-temperature power law that the authors find consistent with dirty $d$-wave pairing,
+    while Nd-based films show nodeless-like behaviour
+    that the same authors attribute to Nd magnetism~\cite{Harvey2025Nodal};
+    another penetration-depth study reports a rare-earth-dependent order
+    parameter~\cite{Chow2022Penetration}.
+    For an optimally doped Nd$_{0.85}$Sr$_{0.15}$NiO$_2$ film,
+    the terahertz responses detect no $s$-wave component
+    and are in line with $d$-wave pairing in the dirty limit,
+    which the authors take to suggest $d$-wave dominance on the Fermi
+    surfaces~\cite{Cheng2024NickelateDwave}.
+    These sources do not fit an inter-pocket $s^\pm$ model,
+    and no phase-sensitive test was identified among the sources examined.
+    They therefore do not definitively discriminate $d$-wave from inter-pocket $s^\pm$ pairing,
+    and they do not establish that the falsification criteria
+    of Section~\ref{subsec:nickelates-falsifiability} are met.
+    This is not a validation of the $s^\pm$ scenario.
+
+  \subsection{Critical Temperature: Conditional Relation}
     \label{subsec:nickelates-tc}
 
-    To leading order,
-    the transition temperature in the quasi-2D regime
-    obeys
+    Within the present framework,
+    the transition temperature of a quasi-2D layer
+    obeys the conditional relation of Eq.~\eqref{eq:Tc-general},
     \begin{equation}
       k_B T_c
-      \simeq
+      \sim
       \frac{\pi}{2}
       \delta J
       \, f(r_{\mathcal F}),
     \end{equation}
-    as introduced in Eq.~\ref{eq:Tc-general}.
+    which assumes the BKT criterion
+    and a renormalized stiffness proportional to $\delta J\, f(r_{\mathcal F})$.
 
-    For nickelates,
-    using representative experimental values
-    \begin{equation}
-      J_{\mathrm{Ni}}
-      \approx
-      60\text{--}80 \,\mathrm{meV},
-      \qquad
-      \delta_{\mathrm{opt}}^{\mathrm{Ni}}
-      \approx
-      0.20,
-    \end{equation}
-    and taking
-    $r_{\mathcal F}^{\mathrm{Ni}}$
-    as a first-order proxy
-    for the reduced $(\pi,\pi)$ structure factor,
-    one obtains
-    \begin{equation}
-      \frac{T_c^{\mathrm{Ni}}}{T_c^{\mathrm{Cu}}}
-      \approx
-      \frac{\delta_{\mathrm{Ni}} J_{\mathrm{Ni}}}
-      {\delta_{\mathrm{Cu}} J_{\mathrm{Cu}}}
-      \cdot
-      \frac{
-        r_{\mathcal F}^{\mathrm{Ni}}
-      }{
-        r_{\mathcal F}^{\mathrm{Cu}}
-      },
-    \end{equation}
-    up to order-unity corrections.
-
-    Using representative cuprate values
-    $J_{\mathrm{Cu}}\approx120\text{--}150\,\mathrm{meV}$
-    and $\delta_{\mathrm{opt}}^{\mathrm{Cu}}\approx0.16$,
-    this estimate yields
-    \begin{equation}
-      T_c^{\mathrm{Ni}}
-      \sim
-      0.3\text{--}0.4 \,
-      T_c^{\mathrm{Cu}},
-    \end{equation}
-    consistent with observed nickelate
-    transition temperatures in the 10--40\,K range,
-    and potentially higher under pressure.
-
-    This estimate involves no free fitting parameter.
-    All quantities entering the ratio
-    ($J$, $\delta$, $S(\pi,\pi)$)
-    are independently measurable.
+    No numerical nickelate $T_c$ is derived from it here.
+    Two inputs are missing:
+    the function $f$ is not determined,
+    and no measured value of $r_{\mathcal F}$
+    is available for cuprates or nickelates
+    (Appendix~\ref{app:nickelate_Tc}).
+    A ratio of nickelate to cuprate critical temperatures
+    therefore cannot be formed without assumed values,
+    and none is used.
 
   \subsection{Disorder and Pressure Signatures}
     \label{subsec:nickelates-signatures}
@@ -181,10 +168,9 @@
     are modified,
     entering the framework
     through $J$ and $r_{\mathcal F}$.
-    An enhancement of $T_c$
-    correlated with measurable changes
-    in magnetic excitation spectra
-    would support the structural interpretation.
+    Because neither $f$ nor $r_{\mathcal F}(P)$ is determined,
+    the framework makes no quantitative prediction for $T_c(P)$;
+    a pressure test would first require that relation.
 
   \subsection{Experimental Falsifiability}
     \label{subsec:nickelates-falsifiability}
@@ -194,7 +180,7 @@
     \begin{itemize}
       \item
       A robust $d_{x^2-y^2}$ gap symmetry
-      is conclusively established in nickelates
+      is conclusively established in infinite-layer nickelates
       despite reduced $(\pi,\pi)$ frustration.
 
       \item
@@ -203,12 +189,6 @@
       matches precisely either
       pure $d$-wave
       or fully Anderson-protected $s^{++}$ behavior.
-
-      \item
-      $T_c$ enhancement under pressure
-      occurs without measurable modification
-      of magnetic excitation scales
-      or frustration proxies.
     \end{itemize}
 
     The predictive content of the framework

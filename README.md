@@ -22,7 +22,7 @@ Superconductivity exhibits distinct phenomenology across material families:
 
 - conventional superconductors with mediator-assisted pairing
 - cuprates with robust $d_{x^2-y^2}$ symmetry and pseudogap behavior
-- nickelates with reduced magnetic frustration and emerging $s^{\pm}$ symmetry
+- infinite-layer nickelates, for which this work predicts an extended $s^{\pm}$ class
 
 These regimes are typically modeled using distinct microscopic mechanisms.
 
@@ -72,7 +72,7 @@ frustration response function.
 
 In infinite-layer nickelates:
 
-- magnetic frustration is reduced and partially isotropized
+- magnetic frustration is assumed to be reduced and partially isotropized
 - the framework predicts extended $s^{\pm}$ symmetry
 - intermediate sensitivity to non-magnetic disorder is expected
 - the shift from $B_{1g}$ to $A_{1g}^{\pm}$ symmetry follows from the same
@@ -82,22 +82,30 @@ The treatment uses an effective frustration ratio rather than a full
 multi-band resolution.
 Quantitative multi-sheet gap structure is deferred to future work.
 
+For the infinite-layer samples examined (penetration depth, terahertz and electron-irradiation
+studies), the clause that the gap is nodeless within each pocket is in tension with some
+observations. These sources do not definitively discriminate $d$-wave from inter-pocket $s^{\pm}$
+pairing, and they do not establish that the paper's falsification criteria are met. This is not a
+validation of the $s^{\pm}$ scenario. The prediction makes no statement about bilayer
+$\mathrm{La_3Ni_2O_7}$.
+
 ## Critical Temperature Scaling
 
-To leading order, the critical temperature scales as:
+The paper uses the conditional phenomenological relation
 
-Tc proportional to (π/2) × delta × J × f(rF)
+$$k_B T_c \sim \frac{\pi}{2}\,\delta J\, f(r_F),$$
 
 where:
 
-- delta is the carrier concentration
-- J is the magnetic exchange scale
-- rF is a measurable frustration amplitude
-- f(rF) encodes the monotonic response of phase stiffness to frustration
+- $\delta$ is the carrier concentration
+- $J$ is the magnetic exchange scale
+- $r_F$ is a frustration ratio defined through the equal-time structure factor $S(\pi,\pi)$
+- $f(r_F)$ is a dimensionless function whose form is not determined
 
-The scaling is calibrated on LSCO and applied to nickelates using independently
-measured RIXS and neutron scattering data.
-Predicted Tc ranges overlap experimental values without adjustable parameters.
+The relation assumes the BKT criterion and a renormalized stiffness proportional to
+$\delta J\, f(r_F)$. No measured value of $r_F$ is available, so no numerical $T_c$ is predicted.
+Version 1.2 withdraws the numerical nickelate estimates of version 1.1, which rested on assumed
+frustration ratios.
 
 ## Predictions and Falsifiability
 
@@ -106,7 +114,6 @@ The framework yields experimentally testable predictions:
 - symmetry selection determined by dominant frustration channel
 - disorder sensitivity distinguishing d-wave and s± regimes
 - phase stiffness scaling with delta × J
-- pressure dependence constrained by J(P) × rF(P)
 
 If these relations are violated by independent measurements,
 the mechanism is falsified.
@@ -168,5 +175,5 @@ the charged-phase, Maxwell and contour/bulk conditions stated in the paper.
 The volume composite density is $n_s$; the energy stiffness of a layer of specified thickness $d$ is
 $\Upsilon=\hbar^2 d n_s/m^*$. SI screening gives $\lambda_L^{-2}=4\mu_0e^2n_s/m^*$;
 the BKT criterion uses $\Upsilon_R(T_c^-)$. Scaling with $\delta J$ is an energy-stiffness Ansatz.
-The existing calibrated ratio estimates remain conditional on a common renormalized-stiffness matching;
-no thickness, mass or new constant is fitted to save their values. Compilation generates `out/`.
+Any quantitative use of the $\delta J$ scaling would remain conditional on a common
+renormalized-stiffness matching; no thickness, mass or new constant is fitted. Compilation generates `out/`.

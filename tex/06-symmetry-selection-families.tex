@@ -108,7 +108,7 @@
 
     The transition temperature then scales as
     \begin{equation}
-      T_c
+      k_B T_c
       \sim
       \frac{\pi}{2}
       \delta J
@@ -117,30 +117,20 @@
       \label{eq:Tc-general}
     \end{equation}
     where $f(r_{\mathcal F})$
-    is a monotonic function encoding
+    is a dimensionless function encoding
     the effect of frustration amplitude
     on phase stiffness and composite stability.
+    Its form is not determined in this work,
+    and no property of $f$ is used beyond its dimensionless character.
 
-    The precise functional form of $f$
-    is model-dependent.
-    However,
-    its qualitative behavior is constrained:
-
-    \begin{itemize}
-      \item
-      $f(r_{\mathcal F})$ increases
-      from zero at vanishing frustration
-      to a maximum at intermediate $r_{\mathcal F}$.
-
-      \item
-      For very large $r_{\mathcal F}$,
-      phase stiffness is suppressed by reduced mobility,
-      and $T_c$ decreases.
-    \end{itemize}
-
-    Equation~\ref{eq:Tc-general}
-    provides a structural comparison tool
-    between related compounds.
+    Equation~\eqref{eq:Tc-general}
+    is a conditional phenomenological relation:
+    it assumes the BKT criterion, Eq.~\eqref{eq:BKT},
+    and a renormalized stiffness proportional to $\delta J\, f(r_{\mathcal F})$
+    (Section~\ref{sec:phase-stiffness}).
+    It organizes comparisons between related compounds,
+    but yields no numerical $T_c$
+    without a determination of $f$ and a measured $r_{\mathcal F}$.
 
   \subsection{Preparation for Nickelates}
     \label{subsec:preparation-nickelates}
@@ -151,13 +141,13 @@
     yielding $d_{x^2-y^2}$ symmetry
     as the lowest-cost representation.
 
-    Nickelates share similar lattice symmetry
+    Infinite-layer nickelates share similar lattice symmetry
     but exhibit reduced antiferromagnetic correlations,
     modified Fermi surface topology,
     and a smaller exchange scale.
 
     Within the present framework,
-    these differences imply:
+    these differences are taken to imply:
 
     \begin{enumerate}
       \item
@@ -172,4 +162,4 @@
     \end{enumerate}
 
     The next section develops
-    the resulting quantitative and qualitative predictions.
+    the resulting predictions for infinite-layer nickelates.
